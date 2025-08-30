@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnapNBuy - Women</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="categories.html">Categories</a>
+    <a href="men.html">Men</a>
+    <a href="women.html">Women</a>
+    <a href="accessories.html">Accessories</a>
+    <a href="jackets.html">Jackets</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="cart.html" class="cart-link">🛒 <span id="cart-count">0</span></a>
+  </nav>
+
+  <h1>Women's Clothing</h1>
+
+  <div class="products">
+    <div class="product">
+      <img src="assests/products/women/women-dress1.jpeg" alt="Floral Dress">
+      <h3>Floral Dress</h3>
+      <p>₹450</p>
+      <button onclick="addToCart('Floral Dress', 45)">🛒 Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="assests/products/women/women-top1.jpeg" alt="Trendy Top">
+      <h3>Trendy Top</h3>
+      <p>₹125</p>
+      <button onclick="addToCart('Trendy Top', 25)">🛒 Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="assests/products/women/women-skirt2.jpeg" alt="Casual Skirt">
+      <h3>Casual Skirt</h3>
+      <p>₹200</p>
+      <button onclick="addToCart('Casual Skirt', 30)">🛒 Add to Cart</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

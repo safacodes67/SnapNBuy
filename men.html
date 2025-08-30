@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnapNBuy - Men’s Clothing</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Navbar (Global + Sticky) -->
+  <header>
+    <div class="logo">SnapNBuy</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown">
+          <a href="categories.html">Categories</a>
+          <ul class="dropdown-menu">
+            <li><a href="men.html">Men’s Clothing</a></li>
+            <li><a href="women.html">Women’s Clothing</a></li>
+            <li><a href="unisex.html">Unisex</a></li>
+            <li><a href="jackets.html">Jackets</a></li>
+            <li><a href="accessories.html">Accessories</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+    <div class="icons">
+      <a href="#"><span>❤️</span></a>
+      <a href="cart.html" class="cart-link">
+        🛒 <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Men’s Products -->
+  <section class="products">
+    <h2>Men’s Clothing</h2>
+    <div class="product-grid">
+
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="assests/products/men/men-shirt1.jpeg" alt="Men Shirt">
+        <h3>Casual Shirt</h3>
+        <p>₹150</p>
+        <div class="colors">
+          <span class="color blue" onclick="changeColor(this, 'assests/products/men/men-shirt-blue.jpeg')"></span>
+          <span class="color red" onclick="changeColor(this, 'assests/products/men/men-shirt-red.jpeg')"></span>
+        </div>
+        <div class="actions">
+          <button onclick="addToLiked('Casual Shirt')">❤️</button>
+          <button onclick="addToCart('Casual Shirt', 150)">🛒</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="assests/products/men/men-jeans1.jpeg" alt="Jeans">
+        <h3>Denim Jeans</h3>
+        <p>₹450</p>
+        <div class="colors">
+          <span class="color black" onclick="changeColor(this, 'assests/products/men/men-jeans-black.jpeg')"></span>
+          <span class="color blue" onclick="changeColor(this, 'assests/products/men/men-jeans-blue.jpeg')"></span>
+        </div>
+        <div class="actions">
+          <button onclick="addToLiked('Denim Jeans')">❤️</button>
+          <button onclick="addToCart('Denim Jeans', 450)">🛒</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="assests/products/men/men-hoodie1.jpeg" alt="Hoodie">
+        <h3>Hoodie</h3>
+        <p>₹500</p>
+        <div class="colors">
+          <span class="color gray" onclick="changeColor(this, 'assests/products/men/men-hoodie-gray.jpeg')"></span>
+          <span class="color black" onclick="changeColor(this, 'assests/products/men/men-hoodie-black.jpeg')"></span>
+        </div>
+        <div class="actions">
+          <button onclick="addToLiked('Hoodie')">❤️</button>
+          <button onclick="addToCart('Hoodie', 500)">🛒</button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="assests/products/men/men-tshirt1.jpeg" alt="T-shirt">
+        <h3>Graphic T-shirt</h3>
+        <p>₹250</p>
+        <div class="colors">
+          <span class="color white" onclick="changeColor(this, 'assests/products/men/men-tshirt-white.jpeg')"></span>
+          <span class="color black" onclick="changeColor(this, 'assests/products/men/men-tshirt-black.jpeg')"></span>
+        </div>
+        <div class="actions">
+          <button onclick="addToLiked('Graphic T-shirt')">❤️</button>
+          <button onclick="addToCart('Graphic T-shirt', 250)">🛒</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>

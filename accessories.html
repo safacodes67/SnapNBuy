@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnapNBuy - Accessories</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="categories.html">Categories</a>
+    <a href="men.html">Men</a>
+    <a href="women.html">Women</a>
+    <a href="accessories.html">Accessories</a>
+    <a href="jackets.html">Jackets</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="cart.html" class="cart-link">🛒 <span id="cart-count">0</span></a>
+  </nav>
+
+  <h1>Accessories</h1>
+
+  <div class="products">
+    <div class="product">
+      <img src="assests/products/accessories/accessories-sunglass.jpeg" alt="Sunglasses">
+      <h3>Sunglasses</h3>
+      <p>₹120</p>
+      <button onclick="addToCart('Sunglasses', 20)">🛒 Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="assests/products/accessories/accessories-watch.jpeg" alt="Wrist Watch">
+      <h3>Wrist Watch</h3>
+      <p>₹120</p>
+      <button onclick="addToCart('Wrist Watch', 80)">🛒 Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="assests/products/accessories/accessories-hat.jpeg" alt="Fashion Hat">
+      <h3>Fashion Hat</h3>
+      <p>₹100</p>
+      <button onclick="addToCart('Fashion Hat', 25)">🛒 Add to Cart</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

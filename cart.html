@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnapNBuy | Cart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar (reuse your main navbar here) -->
+  <header>
+    <h1>🛒 Your Cart</h1>
+  </header>
+
+  <main class="cart-container">
+    <table class="cart-table">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Total</th>
+          <th>Remove</th>
+        </tr>
+      </thead>
+      <tbody id="cart-items">
+        <!-- Products will be injected by JS -->
+      </tbody>
+    </table>
+
+    <div class="cart-summary">
+      <h3>Cart Total: ₹<span id="cart-total">0</span></h3>
+      <a href="checkout.html" class="btn">Proceed to Checkout</a>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
